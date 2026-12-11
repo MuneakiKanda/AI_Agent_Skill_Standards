@@ -13,3 +13,11 @@ AIエージェント向けSkillの設計・実装・品質確認の基準をま�
 - [Antigravity CLI](platforms/antigravity.md) — 検証で観測した読み込み上限と暫定の設計目標
 - [Claude Code](platforms/claude-code.md) — 対象環境で確認する項目
 - [Codex](platforms/codex.md) — 対象環境で確認する項目
+
+## 共通技術標準（v0.2.1 試行承認済み・開始前）
+
+- [共通技術標準](standards/common-technical-standard.md)
+- [現行ツール選定表](standards/current-tool-selection.md)
+- [レビュー決定記録](decisions/technical-standard-v0.2.1.md)
+
+対象は ai-girls-toolbox 一件。恒久標準ではなく、実機検証は未実施です。
